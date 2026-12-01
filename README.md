@@ -8,7 +8,7 @@ The projects showcase practical workflows, from processing geographic data to in
 
 **ArcGIS Field Maps · ArcGIS Online · ArcGIS Pro · Field Geology · Geological Cartography**
 
-A collaborative field-mapping project in the **Gorce Mountains, southern Poland**. During geological exercises (15–22 July 2026), the team documented rock outcrops, measured bedding orientation, collected georeferenced observations and interpreted lithostratigraphic units and structural features to produce a detailed geological map.
+A field-mapping project in the **Gorce Mountains**. During geological exercises , my team and I documented rock outcrops, measured bedding orientation, collected georeferenced observations and interpreted lithostratigraphic units and structural features to produce a detailed geological map.
 
 [![Geological map of Szczawa — Magorzyca sheet](geological-mapping-szczawa/assets/szczawa-geological-map.png)](geological-mapping-szczawa/maps/szczawa-geological-map.pdf)
 
